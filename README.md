@@ -1,32 +1,57 @@
-# Senior Full Stack Engineer
+<div align="center">
 
-Building scalable web applications across frontend, backend, and data layers.
+# 👨‍💻 Senior Full Stack Engineer
+
+### Building scalable products across frontend, backend, and data layers
+
+</div>
 
 ---
 
-## 🚀 Skills
+## 🧭 Overview
 
-<p>
-  <!-- Frontend -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40"/>
+I design and build **end-to-end systems** — from intuitive user interfaces to highly scalable backend architectures and reliable data layers.
 
-  <!-- Backend -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-plain.svg" height="40"/>
+- ⚡ Focused on performance, scalability, and clean design  
+- 🧩 Strong across multiple ecosystems  
+- 🏗️ Experience with both startup speed & enterprise systems  
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codeigniter/codeigniter-plain.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/symfony/symfony-original.svg" height="40"/>
+---
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" height="40"/>
+## 🛠️ Stack
 
-  <!-- Database -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40"/>
-</p>
+### 🎨 Frontend
+![React](https://img.shields.io/badge/React-1a1a1a?style=flat-square&logo=react)
+![Vue](https://img.shields.io/badge/Vue-1a1a1a?style=flat-square&logo=vue.js)
+![Angular](https://img.shields.io/badge/Angular-1a1a1a?style=flat-square&logo=angular)
+
+---
+
+### ⚙️ Backend
+![Node.js](https://img.shields.io/badge/Node.js-1a1a1a?style=flat-square&logo=node.js)
+![Express](https://img.shields.io/badge/Express-1a1a1a?style=flat-square&logo=express)
+![NestJS](https://img.shields.io/badge/NestJS-1a1a1a?style=flat-square&logo=nestjs)
+
+![PHP](https://img.shields.io/badge/PHP-1a1a1a?style=flat-square&logo=php)
+![Laravel](https://img.shields.io/badge/Laravel-1a1a1a?style=flat-square&logo=laravel)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-1a1a1a?style=flat-square&logo=codeigniter)
+![Symfony](https://img.shields.io/badge/Symfony-1a1a1a?style=flat-square&logo=symfony)
+
+![C#](https://img.shields.io/badge/C%23-1a1a1a?style=flat-square&logo=c-sharp)
+![.NET](https://img.shields.io/badge/.NET-1a1a1a?style=flat-square&logo=dotnet)
+
+---
+
+### 🗄️ Data Layer
+![MySQL](https://img.shields.io/badge/MySQL-1a1a1a?style=flat-square&logo=mysql)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a1a1a?style=flat-square&logo=postgresql)
+![MongoDB](https://img.shields.io/badge/MongoDB-1a1a1a?style=flat-square&logo=mongodb)
+
+---
+
+## 🧱 Architecture Mindset
+- Separation of concerns  
+- Scalable service design  
+- Maintainable codebases  
+
+---
